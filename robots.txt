@@ -4,4 +4,4 @@ Allow: /
 User-agent: Mediapartners-Google
 Allow: /
 
-Sitemap: https://yeohoseong86-arch.github.io/lotto-fortune/sitemap.xml
+Sitemap: https://manmul00.github.io/lotto-fortune/sitemap.xml
