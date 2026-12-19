@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://yeohoseong86-arch.github.io/lotto-fortune/sitemap.xml
